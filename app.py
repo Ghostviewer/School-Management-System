@@ -1735,11 +1735,14 @@ class DashboardWindow(QMainWindow):
     def clear_subject_form(self):
         self.subject_name_input.clear()
         self.selected_subject_id = None
+        
 
+if __name__ == "__main__":
+    init_database()
 
-# ──────────────────────────────────────────────────────────
-# NOTE: DO NOT RUN THIS FILE DIRECTLY
-# Execute the root app.py instead:
-#   cd /path/to/school_management/.. && python3 app.py
-# ──────────────────────────────────────────────────────────
+    app = QApplication(sys.argv)
+    window = LoginWindow()
+    window.show()
+    sys.exit(app.exec())
+
 
